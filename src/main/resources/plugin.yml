@@ -1,0 +1,20 @@
+name: KitsPlugin
+version: 1.0.0
+main: pl.kitsplugin.KitsPlugin
+api-version: '1.20'
+authors: [Codex]
+commands:
+  kit:
+    description: Odbierz kit.
+    usage: /kit <nazwa>
+  kits:
+    description: Pokaż listę kitów.
+    usage: /kits
+  kitreload:
+    description: Przeładuj konfigurację pluginu.
+    usage: /kitreload
+    permission: kits.reload
+permissions:
+  kits.reload:
+    default: op
+    description: Pozwala przeładować konfigurację kitów.

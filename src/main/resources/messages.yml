@@ -1,0 +1,19 @@
+common:
+  player-only: "&cTa komenda jest tylko dla gracza."
+  no-permission: "&cNie masz uprawnień do tej akcji."
+
+kit:
+  usage: "&eUżycie: /kit <nazwa>"
+
+kits:
+  list: "&aDostępne kity: &f%kits%"
+
+claim:
+  success: "&aOdebrano kit: &f%kit%"
+  not-found: "&cNie znaleziono kitu."
+  no-permission: "&cNie masz uprawnień do tego kitu."
+  one-time-used: "&cTen kit jednorazowy został już odebrany."
+  cooldown: "&cMusisz poczekać jeszcze &f%seconds%s &cna ponowne odebranie kitu."
+
+reload:
+  success: "&aPrzeładowano konfigurację kitów."
