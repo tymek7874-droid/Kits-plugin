@@ -1,0 +1,22 @@
+name: fafikcode-kits
+version: 1.0.0
+main: pl.tymek24.fafikcodekits.FafikCodeKits
+api-version: '1.20'
+author: TYMEK24
+softdepend: [PlaceholderAPI, Vault]
+commands:
+  kits:
+    aliases: [kit, fafikkits, adminkit]
+    description: Otwiera GUI kitów / admin panel
+    permission: fafikcode.kits.use
+permissions:
+  fafikcode.kits.use:
+    default: true
+  fafikcode.kits.admin:
+    default: op
+  fafikcode.kits.reload:
+    default: op
+  fafikcode.kits.give:
+    default: op
+  fafikcode.kit.*:
+    default: false

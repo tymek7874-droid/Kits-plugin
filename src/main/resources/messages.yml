@@ -1,0 +1,6 @@
+messages:
+  no-permission: "&#FF5555Nie masz permisji."
+  no-kit-permission: "&#FF5555Nie masz permisji na kit: {kit}"
+  cooldown: "&#FFAA00Ten kit ma aktywny cooldown."
+  inventory-full: "&#FF5555Brak miejsca w ekwipunku."
+  kit-received: "&#55FF55Odebrano kit: {kit}"
