@@ -1,0 +1,18 @@
+kits:
+  start:
+    display-name: "&aStart"
+    permission: "fafikcode.kit.start"
+    cooldown: 3600
+    one-time: false
+    icon:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3700
+      type: CHEST
+    items:
+      - ==: org.bukkit.inventory.ItemStack
+        v: 3700
+        type: STONE_SWORD
+      - ==: org.bukkit.inventory.ItemStack
+        v: 3700
+        type: BREAD
+        amount: 16
