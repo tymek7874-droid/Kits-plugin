@@ -1,0 +1,41 @@
+kits:
+  starter:
+    display-name: "&aStarter"
+    permission: ""
+    cooldown-seconds: 1800
+    one-time: false
+    clear-inventory: false
+    items:
+      sword:
+        material: STONE_SWORD
+        amount: 1
+        enchants:
+          DAMAGE_ALL: 1
+      food:
+        material: COOKED_BEEF
+        amount: 16
+    armor:
+      helmet:
+        material: LEATHER_HELMET
+      chestplate:
+        material: LEATHER_CHESTPLATE
+      leggings:
+        material: LEATHER_LEGGINGS
+      boots:
+        material: LEATHER_BOOTS
+
+  pvp:
+    display-name: "&cPvP"
+    permission: "kits.pvp"
+    cooldown-seconds: 3600
+    one-time: false
+    clear-inventory: true
+    items:
+      sword:
+        material: IRON_SWORD
+        amount: 1
+        enchants:
+          DAMAGE_ALL: 2
+      gaps:
+        material: GOLDEN_APPLE
+        amount: 4
